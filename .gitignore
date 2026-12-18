@@ -1,0 +1,15 @@
+# 本地草稿、缓存及真实资料不要纳入仓库
+.DS_Store
+Thumbs.db
+~$*.xlsx
+.~lock.*#
+*.tmp
+*.bak
+*.swp
+.env
+.env.*
+__pycache__/
+node_modules/
+local-drafts/
+private-exports/
+payment-evidence/
